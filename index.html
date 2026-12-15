@@ -8,83 +8,111 @@
 <style>
   *{box-sizing:border-box}
   body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans KR",sans-serif;background:#fff;color:#191919}
-  .wrap{max-width:760px;margin:0 auto;padding:0 16px}
-  header{padding:28px 0 14px;border-bottom:2px solid #191919}
-  h1{font-size:26px;margin:0;letter-spacing:-.5px}
-  h1 .cnt{font-size:14px;font-weight:600;color:#888;margin-left:6px}
-  .sub{color:#666;margin:6px 0 0;font-size:14px;line-height:1.5}
-  .bar{display:flex;gap:8px;align-items:center;padding:14px 0 10px}
-  input[type=search]{flex:1;padding:11px 14px;font-size:15px;border:1px solid #ddd;border-radius:8px;background:#fafafa;outline:none}
+  .wrap{max-width:720px;margin:0 auto;padding:0 16px}
+  header{display:flex;align-items:baseline;gap:8px;padding:16px 0 10px}
+  h1{font-size:20px;margin:0;letter-spacing:-.5px;cursor:pointer}
+  h1 .cnt{font-size:12px;font-weight:600;color:#aaa}
+  .bar{display:flex;gap:8px;align-items:center;padding:0 0 10px}
+  input[type=search]{flex:1;padding:10px 12px;font-size:15px;border:1px solid #e5e5e5;border-radius:8px;background:#fafafa;outline:none;min-width:0}
   input[type=search]:focus{border-color:#191919;background:#fff}
   .sort{display:flex;gap:2px;flex-shrink:0}
-  .sort button{border:0;background:none;padding:6px 8px;font-size:13px;color:#999;cursor:pointer;font-weight:600}
+  .sort button{border:0;background:none;padding:6px 6px;font-size:13px;color:#aaa;cursor:pointer;font-weight:600;white-space:nowrap}
   .sort button.on{color:#191919;text-decoration:underline;text-underline-offset:4px}
-  .cats{display:flex;flex-wrap:wrap;gap:6px;padding:0 0 14px;border-bottom:1px solid #eee}
-  .cats button{border:1px solid #e3e3e3;background:#fff;border-radius:999px;padding:6px 12px;font-size:13px;cursor:pointer;color:#444}
+  .cats{display:flex;gap:6px;padding:0 0 12px;overflow-x:auto;scrollbar-width:none;border-bottom:1px solid #eee}
+  .cats::-webkit-scrollbar{display:none}
+  .cats button{border:1px solid #e8e8e8;background:#fff;border-radius:999px;padding:6px 12px;font-size:13px;cursor:pointer;color:#555;white-space:nowrap;flex-shrink:0}
   .cats button.on{background:#191919;color:#fff;border-color:#191919;font-weight:700}
-  .row{padding:16px 2px 14px;border-bottom:1px solid #f0f0f0}
+  .row{padding:15px 2px 13px;border-bottom:1px solid #f2f2f2;cursor:pointer}
+  .row:active{background:#fafafa}
   .row h2{font-size:17px;margin:0 0 5px;line-height:1.4;letter-spacing:-.3px}
   .row .new{color:#e5484d;font-size:11px;font-weight:800;vertical-align:2px;margin-right:4px}
-  .sum{margin:0 0 8px;font-size:14px;line-height:1.6;color:#444}
-  .meta{font-size:12px;color:#999;display:flex;flex-wrap:wrap;gap:4px 10px;align-items:center}
+  .sum{margin:0 0 8px;font-size:14px;line-height:1.6;color:#555}
+  .meta{font-size:12px;color:#aaa;display:flex;flex-wrap:wrap;gap:4px 10px;align-items:center}
   .meta .ok{color:#3d7a2e;font-weight:700}
   .meta .chk{color:#b07d1e;font-weight:700}
-  details{margin-top:8px}
-  details summary{cursor:pointer;font-size:13px;font-weight:700;color:#555;list-style:none}
-  details summary::-webkit-details-marker{display:none}
-  details summary::after{content:" ▾";color:#bbb}
-  details[open] summary::after{content:" ▴"}
-  details ul{margin:8px 0 4px;padding-left:18px;line-height:1.7;font-size:14px;color:#333}
-  .caution{font-size:13px;color:#8a6d1e;background:#fdf8ec;border-radius:8px;padding:8px 12px;margin-top:8px;line-height:1.6}
-  .src{font-size:12px;margin-top:8px;color:#999;line-height:1.7}
+  .empty{padding:40px 0;color:#aaa;font-size:14px;text-align:center}
+  footer{padding:24px 0 48px;color:#bbb;font-size:12px;line-height:1.7}
+  .back{display:inline-block;padding:16px 0 4px;font-size:14px;font-weight:700;color:#555;cursor:pointer}
+  .detail h2{font-size:24px;line-height:1.35;letter-spacing:-.5px;margin:10px 0 10px}
+  .detail .sum{font-size:16px;color:#333;line-height:1.7}
+  .detail h3{font-size:15px;margin:26px 0 8px}
+  .detail ul{margin:0;padding-left:20px;line-height:1.8;font-size:15px;color:#222}
+  .caution{font-size:14px;color:#8a6d1e;background:#fdf8ec;border-radius:8px;padding:10px 14px;margin-top:10px;line-height:1.7}
+  .src{font-size:13px;margin-top:10px;color:#999;line-height:1.9}
   .src a{color:#3a5f8a;text-decoration:none}
-  .empty{padding:40px 0;color:#999;font-size:14px;text-align:center}
-  footer{padding:24px 0 48px;color:#aaa;font-size:12px;line-height:1.7}
+  .info{font-size:13px;color:#999;line-height:1.8;margin-top:10px}
 </style>
 </head>
 <body>
 <div class="wrap">
-<header>
-  <h1>도쿄생활<span class="cnt" id="cnt"></span></h1>
-  <p class="sub">도쿄 사는 한국인들의 생활 정보. 글마다 출처랑 확인 날짜 붙어 있음.</p>
-</header>
-<div class="bar">
-  <input type="search" id="q" placeholder="궁금한 거 검색 (국보, 전입신고, 쓰레기...)">
-  <div class="sort" id="sort">
-    <button data-s="new" class="on">최신순</button>
-    <button data-s="ok">공식 확인만</button>
+<header><h1 id="logo">도쿄생활 <span class="cnt" id="cnt"></span></h1></header>
+<div id="home">
+  <div class="bar">
+    <input type="search" id="q" placeholder="궁금한 거 검색">
+    <div class="sort" id="sort">
+      <button data-s="new" class="on">최신순</button>
+      <button data-s="ok">공식 확인만</button>
+    </div>
   </div>
+  <div class="cats" id="cats"></div>
+  <main id="list"></main>
+  <footer>아직 준비 중인 정보 모음임. 공식 확인 안 된 건 "확인 중"으로 표시하고 확정된 것처럼 안 씀.</footer>
 </div>
-<div class="cats" id="cats"></div>
-<main id="list"></main>
-<footer>아직 준비 중인 정보 모음임. 공식 확인 안 된 건 "확인 중"으로 표시하고 확정된 것처럼 안 씀.</footer>
+<div id="detail" style="display:none"></div>
 </div>
 <script>
 let articles=[], cat='전체', sort='new';
 const list=document.getElementById('list'), catsEl=document.getElementById('cats'), q=document.getElementById('q'), cnt=document.getElementById('cnt');
+const homeEl=document.getElementById('home'), detailEl=document.getElementById('detail');
 function esc(s){return String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]))}
 function isOk(a){return /공식 확인/.test(a.verification||'')&&!/확인 중/.test(a.verification||'')}
+function metaHtml(a){
+  const ok=isOk(a);
+  return `<div class="meta"><span>${esc(a.category)}</span><span>${esc((a.checked_at||'').slice(2,7).replace('-','.'))}</span><span>출처 ${(a.sources||[]).length}</span>${ok?'<span class="ok">✓ 공식 확인</span>':`<span class="chk">${esc(a.verification)}</span>`}</div>`;
+}
 function render(){
   const kw=q.value.trim();
   let rows=articles.filter(a=>(cat==='전체'||a.category===cat)&&(!kw||(a.title+(a.summary||'')+a.category+a.audience).includes(kw)));
   if(sort==='ok') rows=rows.filter(isOk);
   rows=[...rows].sort((x,y)=>y.id-x.id);
   cnt.textContent='글 '+articles.length+'개';
-  list.innerHTML=rows.length?rows.map(a=>{
-    const ok=isOk(a);
-    const src=(a.sources||[]).map(s=>`<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.title)}</a>`).join(' · ');
-    return `<article class="row">
+  list.innerHTML=rows.length?rows.map(a=>`<article class="row" data-id="${a.id}">
       <h2>${a.id>170?'<span class="new">NEW</span>':''}${esc(a.title)}</h2>
       ${a.summary?`<p class="sum">${esc(a.summary)}</p>`:''}
-      <div class="meta"><span>${esc(a.category)}</span><span>${esc((a.checked_at||'').slice(2,7).replace('-','.'))}</span><span>출처 ${(a.sources||[]).length}</span>${ok?'<span class="ok">✓ 공식 확인</span>':`<span class="chk">${esc(a.verification)}</span>`}<span>${esc(a.region)}</span></div>
-      ${(a.checklist||[]).length||(a.cautions||[]).length?`<details><summary>핵심만 보기</summary>
-        ${(a.checklist||[]).length?`<ul>${a.checklist.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`:''}
-        ${(a.cautions||[]).length?`<div class="caution">${a.cautions.map(x=>esc(x)).join('<br>')}</div>`:''}
-        ${src?`<div class="src">출처: ${src}</div>`:''}
-      </details>`:''}
-    </article>`;
-  }).join(''):'<p class="empty">해당하는 글 아직 없음.</p>';
+      ${metaHtml(a)}
+    </article>`).join(''):'<p class="empty">해당하는 글 아직 없음.</p>';
 }
+function showDetail(a){
+  const src=(a.sources||[]).map(s=>`<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.title)}</a>`).join('<br>');
+  detailEl.innerHTML=`<span class="back" id="back">← 목록으로</span>
+  <div class="detail">
+    <h2>${esc(a.title)}</h2>
+    ${metaHtml(a)}
+    ${a.summary?`<p class="sum">${esc(a.summary)}</p>`:''}
+    ${(a.checklist||[]).length?`<h3>이렇게 하면 됨</h3><ul>${a.checklist.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`:''}
+    ${(a.cautions||[]).length?`<h3>조심할 것</h3><div class="caution">${a.cautions.map(x=>esc(x)).join('<br>')}</div>`:''}
+    <div class="info">대상: ${esc(a.audience)}<br>지역: ${esc(a.region)}<br>확인한 날짜: ${esc(a.checked_at)}<br>다시 확인할 때: ${esc(a.next_recheck)}</div>
+    ${src?`<h3>출처</h3><div class="src">${src}</div>`:''}
+  </div>
+  <footer></footer>`;
+  homeEl.style.display='none'; detailEl.style.display='block';
+  window.scrollTo(0,0);
+  document.getElementById('back').addEventListener('click',()=>{location.hash='';});
+}
+function route(){
+  const m=location.hash.match(/^#\/p\/(\d+)$/);
+  if(m){
+    const a=articles.find(x=>x.id===Number(m[1]));
+    if(a){showDetail(a);return;}
+  }
+  detailEl.style.display='none'; homeEl.style.display='block';
+}
+list.addEventListener('click',e=>{
+  const r=e.target.closest('.row'); if(!r)return;
+  location.hash='#/p/'+r.dataset.id;
+});
+document.getElementById('logo').addEventListener('click',()=>{location.hash='';});
+window.addEventListener('hashchange',route);
 fetch('data/articles.json').then(r=>r.json()).then(d=>{
   articles=d;
   const cats=['전체',...new Set(d.map(a=>a.category))];
@@ -102,7 +130,7 @@ fetch('data/articles.json').then(r=>r.json()).then(d=>{
     render();
   });
   q.addEventListener('input',render);
-  render();
+  render(); route();
 }).catch(()=>{list.innerHTML='<p class="empty">데이터를 불러오지 못했음.</p>'});
 </script>
 </body>
