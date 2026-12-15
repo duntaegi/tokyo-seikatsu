@@ -3,68 +3,87 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>도쿄생활 — 검증된 도쿄 생활 정보</title>
+<title>도쿄생활 — 도쿄 사는 한국인들의 생활 정보</title>
 <meta name="description" content="도쿄 사는 한국인이 헤매지 않도록, 검증된 도쿄 생활 정보를 모아두는 곳.">
 <style>
   *{box-sizing:border-box}
-  body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans KR",sans-serif;background:#f7f7f4;color:#1c1c1a}
-  header{max-width:880px;margin:0 auto;padding:40px 20px 8px}
-  h1{font-size:32px;margin:0 0 8px}
-  .sub{color:#5c5c58;margin:0 0 20px;line-height:1.5}
-  .tools{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 24px}
-  .tools a{background:#fff;border:1px solid #e2e2da;border-radius:999px;padding:8px 14px;color:#1c1c1a;text-decoration:none;font-size:14px}
-  main{max-width:880px;margin:0 auto;padding:0 20px 60px}
-  input[type=search]{width:100%;padding:14px 16px;font-size:16px;border:1px solid #d8d8d0;border-radius:12px;background:#fff}
-  .cats{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 20px}
-  .cats button{border:1px solid #d8d8d0;background:#fff;border-radius:999px;padding:7px 14px;font-size:14px;cursor:pointer}
-  .cats button.on{background:#1c1c1a;color:#fff;border-color:#1c1c1a}
-  .card{background:#fff;border:1px solid #e6e6de;border-radius:14px;padding:18px;margin:0 0 12px}
-  .card h2{font-size:18px;margin:6px 0 8px;line-height:1.4}
-  .meta{font-size:13px;color:#6a6a64;line-height:1.6}
-  .badge{display:inline-block;font-size:12px;font-weight:600;border-radius:6px;padding:3px 8px;background:#eef3e6;color:#4a6428}
-  .badge.check{background:#f6ecd9;color:#7a5a1e}
-  .src{font-size:13px;margin-top:8px}
-  .src a{color:#3a5f8a}
-  .sum{margin:0 0 8px;line-height:1.55}
-  details{margin-top:10px}
-  details summary{cursor:pointer;font-size:14px;font-weight:600}
-  details ul{margin:8px 0;padding-left:20px;line-height:1.65;font-size:14px}
-  footer{max-width:880px;margin:0 auto;padding:0 20px 40px;color:#8a8a84;font-size:13px;line-height:1.6}
+  body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans KR",sans-serif;background:#fff;color:#191919}
+  .wrap{max-width:760px;margin:0 auto;padding:0 16px}
+  header{padding:28px 0 14px;border-bottom:2px solid #191919}
+  h1{font-size:26px;margin:0;letter-spacing:-.5px}
+  h1 .cnt{font-size:14px;font-weight:600;color:#888;margin-left:6px}
+  .sub{color:#666;margin:6px 0 0;font-size:14px;line-height:1.5}
+  .bar{display:flex;gap:8px;align-items:center;padding:14px 0 10px}
+  input[type=search]{flex:1;padding:11px 14px;font-size:15px;border:1px solid #ddd;border-radius:8px;background:#fafafa;outline:none}
+  input[type=search]:focus{border-color:#191919;background:#fff}
+  .sort{display:flex;gap:2px;flex-shrink:0}
+  .sort button{border:0;background:none;padding:6px 8px;font-size:13px;color:#999;cursor:pointer;font-weight:600}
+  .sort button.on{color:#191919;text-decoration:underline;text-underline-offset:4px}
+  .cats{display:flex;flex-wrap:wrap;gap:6px;padding:0 0 14px;border-bottom:1px solid #eee}
+  .cats button{border:1px solid #e3e3e3;background:#fff;border-radius:999px;padding:6px 12px;font-size:13px;cursor:pointer;color:#444}
+  .cats button.on{background:#191919;color:#fff;border-color:#191919;font-weight:700}
+  .row{padding:16px 2px 14px;border-bottom:1px solid #f0f0f0}
+  .row h2{font-size:17px;margin:0 0 5px;line-height:1.4;letter-spacing:-.3px}
+  .row .new{color:#e5484d;font-size:11px;font-weight:800;vertical-align:2px;margin-right:4px}
+  .sum{margin:0 0 8px;font-size:14px;line-height:1.6;color:#444}
+  .meta{font-size:12px;color:#999;display:flex;flex-wrap:wrap;gap:4px 10px;align-items:center}
+  .meta .ok{color:#3d7a2e;font-weight:700}
+  .meta .chk{color:#b07d1e;font-weight:700}
+  details{margin-top:8px}
+  details summary{cursor:pointer;font-size:13px;font-weight:700;color:#555;list-style:none}
+  details summary::-webkit-details-marker{display:none}
+  details summary::after{content:" ▾";color:#bbb}
+  details[open] summary::after{content:" ▴"}
+  details ul{margin:8px 0 4px;padding-left:18px;line-height:1.7;font-size:14px;color:#333}
+  .caution{font-size:13px;color:#8a6d1e;background:#fdf8ec;border-radius:8px;padding:8px 12px;margin-top:8px;line-height:1.6}
+  .src{font-size:12px;margin-top:8px;color:#999;line-height:1.7}
+  .src a{color:#3a5f8a;text-decoration:none}
+  .empty{padding:40px 0;color:#999;font-size:14px;text-align:center}
+  footer{padding:24px 0 48px;color:#aaa;font-size:12px;line-height:1.7}
 </style>
 </head>
 <body>
+<div class="wrap">
 <header>
-  <h1>도쿄생활</h1>
-  <p class="sub">도쿄 사는 한국인이 헤매지 않도록, 검증된 도쿄 생활 정보를 모아두는 곳이에요. 글마다 검증 등급과 출처, 확인 날짜를 붙여요.</p>
+  <h1>도쿄생활<span class="cnt" id="cnt"></span></h1>
+  <p class="sub">도쿄 사는 한국인들의 생활 정보. 글마다 출처랑 확인 날짜 붙어 있음.</p>
 </header>
-<main>
-  <input type="search" id="q" placeholder="궁금한 걸 검색해 보세요 (예: 국보, 전입신고, 쓰레기)">
-  <div class="cats" id="cats"></div>
-  <div id="list"></div>
-</main>
-<footer>아직 준비 중인 정보 모음이에요. 공식 확인이 안 된 주제는 “확인 중”으로 표시하고, 확정된 것처럼 쓰지 않아요.</footer>
+<div class="bar">
+  <input type="search" id="q" placeholder="궁금한 거 검색 (국보, 전입신고, 쓰레기...)">
+  <div class="sort" id="sort">
+    <button data-s="new" class="on">최신순</button>
+    <button data-s="ok">공식 확인만</button>
+  </div>
+</div>
+<div class="cats" id="cats"></div>
+<main id="list"></main>
+<footer>아직 준비 중인 정보 모음임. 공식 확인 안 된 건 "확인 중"으로 표시하고 확정된 것처럼 안 씀.</footer>
+</div>
 <script>
-let articles=[], cat='전체';
-const list=document.getElementById('list'), catsEl=document.getElementById('cats'), q=document.getElementById('q');
+let articles=[], cat='전체', sort='new';
+const list=document.getElementById('list'), catsEl=document.getElementById('cats'), q=document.getElementById('q'), cnt=document.getElementById('cnt');
 function esc(s){return String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]))}
+function isOk(a){return /공식 확인/.test(a.verification||'')&&!/확인 중/.test(a.verification||'')}
 function render(){
   const kw=q.value.trim();
-  const rows=articles.filter(a=>(cat==='전체'||a.category===cat)&&(!kw||(a.title+a.category+a.audience).includes(kw)));
+  let rows=articles.filter(a=>(cat==='전체'||a.category===cat)&&(!kw||(a.title+(a.summary||'')+a.category+a.audience).includes(kw)));
+  if(sort==='ok') rows=rows.filter(isOk);
+  rows=[...rows].sort((x,y)=>y.id-x.id);
+  cnt.textContent='글 '+articles.length+'개';
   list.innerHTML=rows.length?rows.map(a=>{
-    const check=/확인 중|필요|커뮤니티/.test(a.verification||'');
+    const ok=isOk(a);
     const src=(a.sources||[]).map(s=>`<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.title)}</a>`).join(' · ');
-    return `<article class="card">
-      <span class="badge${check?' check':''}">${esc(a.verification)}</span>
-      <h2>${esc(a.title)}</h2>
+    return `<article class="row">
+      <h2>${a.id>170?'<span class="new">NEW</span>':''}${esc(a.title)}</h2>
       ${a.summary?`<p class="sum">${esc(a.summary)}</p>`:''}
-      <div class="meta">${esc(a.category)} · ${esc(a.region)}<br>대상: ${esc(a.audience)} · 확인: ${esc(a.checked_at)} · 출처 ${(a.sources||[]).length}개</div>
-      ${(a.checklist||[]).length||(a.cautions||[]).length?`<details><summary>핵심 체크리스트와 주의사항</summary>
+      <div class="meta"><span>${esc(a.category)}</span><span>${esc((a.checked_at||'').slice(2,7).replace('-','.'))}</span><span>출처 ${(a.sources||[]).length}</span>${ok?'<span class="ok">✓ 공식 확인</span>':`<span class="chk">${esc(a.verification)}</span>`}<span>${esc(a.region)}</span></div>
+      ${(a.checklist||[]).length||(a.cautions||[]).length?`<details><summary>핵심만 보기</summary>
         ${(a.checklist||[]).length?`<ul>${a.checklist.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`:''}
-        ${(a.cautions||[]).length?`<div class="meta"><strong>주의</strong></div><ul>${a.cautions.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`:''}
+        ${(a.cautions||[]).length?`<div class="caution">${a.cautions.map(x=>esc(x)).join('<br>')}</div>`:''}
+        ${src?`<div class="src">출처: ${src}</div>`:''}
       </details>`:''}
-      ${src?`<div class="src">출처: ${src}</div>`:''}
     </article>`;
-  }).join(''):'<p class="meta">해당하는 글이 아직 없어요.</p>';
+  }).join(''):'<p class="empty">해당하는 글 아직 없음.</p>';
 }
 fetch('data/articles.json').then(r=>r.json()).then(d=>{
   articles=d;
@@ -76,9 +95,15 @@ fetch('data/articles.json').then(r=>r.json()).then(d=>{
     catsEl.querySelectorAll('button').forEach(x=>x.classList.toggle('on',x===b));
     render();
   });
+  document.getElementById('sort').addEventListener('click',e=>{
+    const b=e.target.closest('button'); if(!b)return;
+    sort=b.dataset.s;
+    document.querySelectorAll('#sort button').forEach(x=>x.classList.toggle('on',x===b));
+    render();
+  });
   q.addEventListener('input',render);
   render();
-}).catch(()=>{list.innerHTML='<p class="meta">데이터를 불러오지 못했어요.</p>'});
+}).catch(()=>{list.innerHTML='<p class="empty">데이터를 불러오지 못했음.</p>'});
 </script>
 </body>
 </html>
