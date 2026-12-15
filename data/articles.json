@@ -4,359 +4,697 @@
     "category": "구청·보험",
     "title": "회사 보험으로 바뀌면 국보는 자동 탈퇴될까?",
     "status": "researched",
-    "verification": null,
+    "verification": "공식 확인",
     "checked_at": "2026-12-15",
-    "area": null,
-    "audience": null,
-    "sources": [],
-    "next_review": null
+    "region": "도쿄 (필요서류·전자신청은 신주쿠구 사례 기준)",
+    "audience": "국보에서 회사 건강보험으로 바뀐 사람과 피부양가족",
+    "sources": [
+      {
+        "title": "www.city.shinjuku.lg.jp",
+        "url": "https://www.city.shinjuku.lg.jp/hoken/file02_02_00001.html"
+      },
+      {
+        "title": "www.city.shinjuku.lg.jp",
+        "url": "https://www.city.shinjuku.lg.jp/kenkou/hoken01_002065_00002.html"
+      },
+      {
+        "title": "www.city.okazaki.lg.jp",
+        "url": "https://www.city.okazaki.lg.jp/kenko/kokuho/1012378/1002055/1002057.html"
+      }
+    ],
+    "next_recheck": "게시 직전, 거주 구별 전자신청·우편 가능 여부."
   },
   {
     "id": 2,
     "category": "구청·보험",
     "title": "전입신고는 언제까지?",
     "status": "researched",
-    "verification": null,
+    "verification": "공식 확인",
     "checked_at": "2026-12-15",
-    "area": null,
-    "audience": null,
-    "sources": [],
-    "next_review": null
+    "region": "도쿄",
+    "audience": "이사한 한국인·중장기 재류자",
+    "sources": [
+      {
+        "title": "www.soumu.go.jp",
+        "url": "https://www.soumu.go.jp/main_content/000753608.pdf"
+      },
+      {
+        "title": "www.city.shinjuku.lg.jp",
+        "url": "http://www.city.shinjuku.lg.jp/content/000452172.pdf"
+      },
+      {
+        "title": "www.city.suginami.tokyo.jp",
+        "url": "https://www.city.suginami.tokyo.jp/s018/537.html"
+      }
+    ],
+    "next_recheck": "2027년 3~4월 이사 성수기 전, 구별 창구 시간·예약 방식."
   },
   {
     "id": 3,
     "category": "구청·보험",
     "title": "주민세는 언제 어떻게 내나?",
     "status": "researched",
-    "verification": null,
+    "verification": "공식 확인(보통징수 기한은 신주쿠구 사례)",
     "checked_at": "2026-12-15",
-    "area": null,
-    "audience": null,
-    "sources": [],
-    "next_review": null
+    "region": "일본 (보통징수 기한은 신주쿠구 사례)",
+    "audience": "1월 1일 일본에 주소가 있고 일정 소득이 있는 외국인 포함",
+    "sources": [
+      {
+        "title": "www.soumu.go.jp",
+        "url": "https://www.soumu.go.jp/main_content/000679117.pdf"
+      },
+      {
+        "title": "www.city.shinjuku.lg.jp",
+        "url": "https://www.city.shinjuku.lg.jp/hoken/file04_04_00001.html"
+      },
+      {
+        "title": "www.city.suginami.tokyo.jp",
+        "url": "https://www.city.suginami.tokyo.jp/s018/537.html"
+      }
+    ],
+    "next_recheck": "매년 5~6월 세액결정·납세통지서 시기."
   },
   {
     "id": 4,
     "category": "구청·보험",
     "title": "마이넘버카드로 구청에서 뭘 할 수 있나?",
     "status": "researched",
-    "verification": null,
+    "verification": "공식 확인(수수료·항목은 신주쿠구 사례)",
     "checked_at": "2026-12-15",
-    "area": null,
-    "audience": null,
-    "sources": [],
-    "next_review": null
+    "region": "도쿄 (수수료·항목은 신주쿠구 사례)",
+    "audience": "마이넘버카드를 가진 거주자",
+    "sources": [
+      {
+        "title": "www.city.shinjuku.lg.jp",
+        "url": "https://www.city.shinjuku.lg.jp/todokede/koseki01_002005.html"
+      },
+      {
+        "title": "digital-agency-news.digital.go.jp",
+        "url": "https://digital-agency-news.digital.go.jp/articles/2024-10-08"
+      },
+      {
+        "title": "www.mhlw.go.jp",
+        "url": "https://www.mhlw.go.jp/stf/newpage_08277.html"
+      },
+      {
+        "title": "www.digital.go.jp",
+        "url": "https://www.digital.go.jp/policies/mynumber_faq_07"
+      }
+    ],
+    "next_recheck": "게시 직전, 구별 수수료·발급 가능 증명서."
   },
   {
     "id": 5,
     "category": "구청·보험",
     "title": "이사하면 구청에 뭘 다시 신고해야 하나?",
     "status": "researched",
-    "verification": null,
+    "verification": "공식 확인(세부 항목은 스기나미구·신주쿠구 사례 일반화, 게시 전 거주 구 대조 필요)",
     "checked_at": "2026-12-15",
-    "area": null,
-    "audience": null,
-    "sources": [],
-    "next_review": null
+    "region": "도쿄 (세부 항목은 스기나미구·신주쿠구 사례)",
+    "audience": "도쿄 안에서 이사하는 한국인",
+    "sources": [
+      {
+        "title": "www.city.suginami.tokyo.jp",
+        "url": "https://www.city.suginami.tokyo.jp/s018/537.html"
+      },
+      {
+        "title": "www.city.shinjuku.lg.jp",
+        "url": "http://www.city.shinjuku.lg.jp/content/000452172.pdf"
+      },
+      {
+        "title": "www.city.shinjuku.lg.jp",
+        "url": "https://www.city.shinjuku.lg.jp/hoken/file02_02_00001.html"
+      },
+      {
+        "title": "www.city.kakogawa.lg.jp",
+        "url": "https://www.city.kakogawa.lg.jp/soshikikarasagasu/shiminbu/siminka/37739.html"
+      }
+    ],
+    "next_recheck": "실제 이사 계획 시점과 게시 직전."
   },
   {
     "id": 6,
     "category": "집·이사",
     "title": "도쿄 월세 초기비용 항목",
     "status": "researched",
-    "verification": null,
+    "verification": "공식 확인(시키킹 원칙) / 개별 금액은 계약별 확인 필요",
     "checked_at": "2026-12-15",
-    "area": null,
-    "audience": null,
-    "sources": [],
-    "next_review": null
+    "region": "일본 민간임대주택 일반",
+    "audience": "민간임대주택 계약자",
+    "sources": [
+      {
+        "title": "www.mlit.go.jp",
+        "url": "https://www.mlit.go.jp/jutakukentiku/house/torikumi/keiyaku/kei02.html"
+      },
+      {
+        "title": "www.villagehouse.jp",
+        "url": "https://www.villagehouse.jp/blog/moving-tips/rental-initial-costs-average/"
+      }
+    ],
+    "next_recheck": "국토교통성 조사 새 연도판 또는 실제 계약 견적 시."
   },
   {
     "id": 7,
     "category": "집·이사",
     "title": "시키킹과 레이킹 차이",
     "status": "researched",
-    "verification": null,
+    "verification": "공식 확인(시키킹) / 레이킹은 기업 자료 보완",
     "checked_at": "2026-12-15",
-    "area": null,
-    "audience": null,
-    "sources": [],
-    "next_review": null
+    "region": "일본 민간임대주택 일반",
+    "audience": "민간임대주택 계약자",
+    "sources": [
+      {
+        "title": "www.mlit.go.jp",
+        "url": "https://www.mlit.go.jp/jutakukentiku/house/torikumi/keiyaku/kei02.html"
+      },
+      {
+        "title": "suumo.jp",
+        "url": "https://suumo.jp/article/oyakudachi/oyaku/chintai/fr_money/chintai_shokihiyou_shikirei/"
+      }
+    ],
+    "next_recheck": "계약서 특약 확인 시, 표준계약서 개정 연 1회."
   },
   {
     "id": 8,
     "category": "집·이사",
     "title": "계약 갱신료",
     "status": "researched",
-    "verification": null,
+    "verification": "공식 확인(원칙) / 최신 관행은 확인 중",
     "checked_at": "2026-12-15",
-    "area": null,
-    "audience": null,
-    "sources": [],
-    "next_review": null
+    "region": "도쿄도 (실제 의무는 계약서 기준)",
+    "audience": "거주용 임대차 계약자",
+    "sources": [
+      {
+        "title": "www.shouhiseikatu.metro.tokyo.lg.jp",
+        "url": "https://www.shouhiseikatu.metro.tokyo.lg.jp/sodan/faq/main/137.html"
+      },
+      {
+        "title": "goutore.jp",
+        "url": "https://goutore.jp/chintaikanrishi/articles/renewal-fee"
+      }
+    ],
+    "next_recheck": "갱신 안내서 수령 시 계약서 대조."
   },
   {
     "id": 9,
     "category": "집·이사",
     "title": "퇴거 원상복구 비용 범위",
     "status": "researched",
-    "verification": null,
+    "verification": "공식 확인(원칙) / 개별 청구액은 계약·현장 확인 필요",
     "checked_at": "2026-12-15",
-    "area": null,
-    "audience": null,
-    "sources": [],
-    "next_review": null
+    "region": "시장 월세 수준 민간임대주택 (도쿄도 조례는 도내 거주용 건물)",
+    "audience": "민간임대주택 세입자",
+    "sources": [
+      {
+        "title": "www.mlit.go.jp",
+        "url": "https://www.mlit.go.jp/jutakukentiku/house/jutakukentiku_house_tk3_000020.html"
+      },
+      {
+        "title": "www.juutakuseisaku.metro.tokyo.lg.jp",
+        "url": "https://www.juutakuseisaku.metro.tokyo.lg.jp/fudosan/tintai/310-3"
+      }
+    ],
+    "next_recheck": "퇴거 통보 전 특약 확인, 청구서 수령 시."
   },
   {
     "id": 10,
     "category": "집·이사",
     "title": "대형 쓰레기 버리는 법",
     "status": "researched",
-    "verification": null,
+    "verification": "공식 확인(에도가와구·신주쿠구·환경성) / 세부사항은 거주 구·시별 확인 필요",
     "checked_at": "2026-12-15",
-    "area": null,
-    "audience": null,
-    "sources": [],
-    "next_review": null
+    "region": "절차 예시는 에도가와구·신주쿠구, 가전 4품목은 전국",
+    "audience": "대형 쓰레기를 버리는 거주자",
+    "sources": [
+      {
+        "title": "www.city.edogawa.tokyo.jp",
+        "url": "https://www.city.edogawa.tokyo.jp/e025/kurashi/gomi_recycle/kategomi/sodai_mosikomi.html"
+      },
+      {
+        "title": "www.city.shinjuku.lg.jp",
+        "url": "https://www.city.shinjuku.lg.jp/content/000259262.pdf"
+      },
+      {
+        "title": "www.env.go.jp",
+        "url": "https://www.env.go.jp/recycle/kaden/gaiyo.html"
+      }
+    ],
+    "next_recheck": "이사·퇴거 일정 확정 즉시 거주 구·시 페이지."
   },
   {
     "id": 11,
     "category": "돈·통신",
     "title": "일본 은행 계좌 개설 필요물",
     "status": "researched",
-    "verification": null,
+    "verification": "공식 확인",
     "checked_at": "2026-12-15",
-    "area": null,
-    "audience": null,
-    "sources": [],
-    "next_review": null
+    "region": "일본 전국 (실제 필요물은 은행 기준)",
+    "audience": "외국인",
+    "sources": [
+      {
+        "title": "www.fsa.go.jp",
+        "url": "https://www.fsa.go.jp/user/livinginjapan.html"
+      },
+      {
+        "title": "www.fsa.go.jp",
+        "url": "https://www.fsa.go.jp/user/01.japanese_2024.pdf"
+      },
+      {
+        "title": "www.jp-bank.japanpost.jp",
+        "url": "https://www.jp-bank.japanpost.jp/kaisetu/kat_gaikokujin.html"
+      }
+    ],
+    "next_recheck": "발행 직전과 실제 개설 은행 확정 시."
   },
   {
     "id": 12,
     "category": "돈·통신",
     "title": "휴대폰 요금제 고를 때 볼 것",
     "status": "researched",
-    "verification": null,
+    "verification": "공식 확인(선택 기준) / 외국인 계약 조건은 업체별 확인 중",
     "checked_at": "2026-12-15",
-    "area": null,
-    "audience": null,
-    "sources": [],
-    "next_review": null
+    "region": "일본 전국",
+    "audience": "휴대폰 이용자",
+    "sources": [
+      {
+        "title": "www.soumu.go.jp",
+        "url": "https://www.soumu.go.jp/menu_seisaku/ictseisaku/keitai_portal/norikae_1.html"
+      },
+      {
+        "title": "www.soumu.go.jp",
+        "url": "https://www.soumu.go.jp/menu_seisaku/ictseisaku/keitai_portal/norikae_3.html"
+      }
+    ],
+    "next_recheck": "특정 요금제 명시 시 발행 직전, 일반 체크리스트 6개월마다."
   },
   {
     "id": 13,
     "category": "돈·통신",
     "title": "한국 송금 수수료 비교법",
     "status": "researched",
-    "verification": null,
+    "verification": "공식 확인(등록 확인·비교 원칙) / 업체별 총비용은 송금 시점 직접 확인 필요",
     "checked_at": "2026-12-15",
-    "area": null,
-    "audience": null,
-    "sources": [],
-    "next_review": null
+    "region": "일본에서 한국으로 송금",
+    "audience": "도쿄 거주 한국인",
+    "sources": [
+      {
+        "title": "www.fsa.go.jp",
+        "url": "https://www.fsa.go.jp/user/livinginjapan.html"
+      },
+      {
+        "title": "www.fsa.go.jp",
+        "url": "https://www.fsa.go.jp/menkyo/menkyo.html"
+      },
+      {
+        "title": "www.fsa.go.jp",
+        "url": "https://www.fsa.go.jp/menkyo/menkyoj/shikin_idou.pdf"
+      }
+    ],
+    "next_recheck": "실제 송금 직전 매번, 업체명·수수료 명시 시 발행 당일."
   },
   {
     "id": 14,
     "category": "돈·통신",
     "title": "신용카드 심사 막히는 부분",
     "status": "researched",
-    "verification": null,
+    "verification": "공식 확인 + 커뮤니티 경험 혼합 / 구체적 탈락 이유는 확인 중",
     "checked_at": "2026-12-15",
-    "area": null,
-    "audience": null,
-    "sources": [],
-    "next_review": null
+    "region": "일본",
+    "audience": "신용카드를 신청하는 외국인 거주자",
+    "sources": [
+      {
+        "title": "www.cic.co.jp",
+        "url": "https://www.cic.co.jp/glossary/credit-information/"
+      },
+      {
+        "title": "www.rakuten-card.co.jp",
+        "url": "https://www.rakuten-card.co.jp/support/guide/residencecard/?_gl=1%2A1r29ms5%2A_ga%2AMTY2NTEwNzI0OC4xNzM0OTUzNTgw%2A_ga_SRYJSR30YM%2AMTczNDk1MzU3OS4xLjAuMTczNDk1MzU3OS4wLjAuMA.."
+      }
+    ],
+    "next_recheck": "특정 카드 명시 시 발행 직전, 경험담은 복수 사례 확인 후."
   },
   {
     "id": 15,
     "category": "돈·통신",
     "title": "포인트 앱 챙길 범위",
     "status": "researched",
-    "verification": null,
+    "verification": "공식 확인(소비자 주의·세금 기본 구분) / 앱 개수·범위는 직접 경험 필요",
     "checked_at": "2026-12-15",
-    "area": null,
-    "audience": null,
-    "sources": [],
-    "next_review": null
+    "region": "일본 전국 (매장·교환처는 지역·생활 패턴별 상이)",
+    "audience": "포인트 앱 이용자",
+    "sources": [
+      {
+        "title": "www.kokusen.go.jp",
+        "url": "https://www.kokusen.go.jp/mimamori/pdf/support_FY2021all.pdf"
+      },
+      {
+        "title": "www.nta.go.jp",
+        "url": "https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/1490qa.htm"
+      }
+    ],
+    "next_recheck": "특정 앱 명시 시 발행 직전 약관, 세금은 연말·확정신고 전."
   },
   {
     "id": 16,
     "category": "병원·약",
     "title": "동네 병원과 큰 병원 구분",
     "status": "researched",
-    "verification": null,
+    "verification": "공식 확인",
     "checked_at": "2026-12-15",
-    "area": null,
-    "audience": null,
-    "sources": [],
-    "next_review": null
+    "region": "도쿄도 (실제 금액은 병원별 확인)",
+    "audience": "의료기관 이용자",
+    "sources": [
+      {
+        "title": "www.hokeniryo.metro.tokyo.lg.jp",
+        "url": "https://www.hokeniryo.metro.tokyo.lg.jp/iryo/iryo_hoken/kanren/syoukaijushin"
+      },
+      {
+        "title": "shinjuku.jcho.go.jp",
+        "url": "https://shinjuku.jcho.go.jp/default/%e5%a4%96%e6%9d%a5%e5%8f%97%e8%a8%ba-2/"
+      }
+    ],
+    "next_recheck": "게시 직전, 이후 연 1회 또는 제도 변경 시."
   },
   {
     "id": 17,
     "category": "병원·약",
     "title": "처방전 약국 제출 기한",
     "status": "researched",
-    "verification": null,
+    "verification": "공식 확인",
     "checked_at": "2026-12-15",
-    "area": null,
-    "audience": null,
-    "sources": [],
-    "next_review": null
+    "region": "일본 전국",
+    "audience": "보험의료기관 발급 처방전 이용자",
+    "sources": [
+      {
+        "title": "www.mhlw.go.jp",
+        "url": "https://www.mhlw.go.jp/stf/newpage_32041.html"
+      },
+      {
+        "title": "www.mhlw.go.jp",
+        "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/denshishohousen_kokumin_QA.html"
+      }
+    ],
+    "next_recheck": "게시 직전, 연 1회."
   },
   {
     "id": 18,
     "category": "병원·약",
     "title": "야간·휴일 아플 때 연락처",
     "status": "researched",
-    "verification": null,
+    "verification": "공식 확인",
     "checked_at": "2026-12-15",
-    "area": null,
-    "audience": null,
-    "sources": [],
-    "next_review": null
+    "region": "도쿄도 (구·시별 진료소는 거주지별 확인)",
+    "audience": "도쿄도 거주자",
+    "sources": [
+      {
+        "title": "www.tfd.metro.tokyo.lg.jp",
+        "url": "https://www.tfd.metro.tokyo.lg.jp/lfe/kyuu_adv/soudan-center.html"
+      },
+      {
+        "title": "www.hokeniryo.metro.tokyo.lg.jp",
+        "url": "https://www.hokeniryo.metro.tokyo.lg.jp/iryo/iryo_hoken/medical_info/himawari"
+      },
+      {
+        "title": "www.hokeniryo.metro.tokyo.lg.jp",
+        "url": "https://www.hokeniryo.metro.tokyo.lg.jp/iryo/sodan/komatta/kyuubyou/24h_annai"
+      },
+      {
+        "title": "www.fukushi.metro.tokyo.lg.jp",
+        "url": "https://www.fukushi.metro.tokyo.lg.jp/kodomo/sodan/k_soudan"
+      }
+    ],
+    "next_recheck": "게시 직전, 연말연시·골든위크 전."
   },
   {
     "id": 19,
     "category": "병원·약",
     "title": "한국 약과 비슷한 일본 약 찾을 때 주의",
     "status": "researched",
-    "verification": null,
+    "verification": "공식 확인(판매 구분·첨부문서·개인수입 주의) / 매장 상담 원활 여부는 직접 경험 필요",
     "checked_at": "2026-12-15",
-    "area": null,
-    "audience": null,
-    "sources": [],
-    "next_review": null
+    "region": "도쿄 약국·드러그스토어",
+    "audience": "한국인 이용자",
+    "sources": [
+      {
+        "title": "www.pmda.go.jp",
+        "url": "https://www.pmda.go.jp/safety/info-services/drugs/items-information/otc-pack-ins/0001.html"
+      },
+      {
+        "title": "www.mhlw.go.jp",
+        "url": "https://www.mhlw.go.jp/stf/newpage_77206.html"
+      },
+      {
+        "title": "www.mhlw.go.jp",
+        "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/iyakuhin/kojinyunyu/index.html"
+      }
+    ],
+    "next_recheck": "게시 직전, 판매 제도·PMDA 화면 변경 시."
   },
   {
     "id": 20,
     "category": "병원·약",
     "title": "건강검진 결과 확인",
     "status": "researched",
-    "verification": null,
+    "verification": "공식 확인(결과 통지·특정검진 대상) / 확인 중(마이나포털 반영, 재검 비용, 판정 표기 차이)",
     "checked_at": "2026-12-15",
-    "area": null,
-    "audience": null,
-    "sources": [],
-    "next_review": null
+    "region": "도쿄 (회사·보험자·자치단체별 상이)",
+    "audience": "직장인·의료보험 가입자",
+    "sources": [
+      {
+        "title": "www.mhlw.go.jp",
+        "url": "https://www.mhlw.go.jp/web/t_doc?dataId=00tc2624&dataType=1&pageNo=1"
+      },
+      {
+        "title": "www.mhlw.go.jp",
+        "url": "https://www.mhlw.go.jp/content/12400000/000616991.pdf"
+      }
+    ],
+    "next_recheck": "게시 직전, 매년 검진 시즌 전."
   },
   {
     "id": 21,
     "category": "마트·살림",
     "title": "마트별 특징과 세일 요일",
     "status": "researched",
-    "verification": null,
+    "verification": "공식 확인(OK 일부) / 확인 중(타 체인 세일 요일) / 커뮤니티 경험(AEON 정리글)",
     "checked_at": "2026-12-15",
-    "area": null,
-    "audience": null,
-    "sources": [],
-    "next_review": null
+    "region": "도쿄 (이용 가능 체인은 거주 구·역세권별 상이)",
+    "audience": "도쿄 거주자",
+    "sources": [
+      {
+        "title": "ok-corporation.jp",
+        "url": "https://ok-corporation.jp/feature/"
+      },
+      {
+        "title": "ok-corporation.jp",
+        "url": "http://ok-corporation.jp/"
+      },
+      {
+        "title": "life-is-family.com",
+        "url": "https://life-is-family.com/aeon-guide/"
+      }
+    ],
+    "next_recheck": "발행 직전, 최소 월 1회 공식 전단·앱 공지."
   },
   {
     "id": 22,
     "category": "마트·살림",
     "title": "한국 음식 대신 쓸 일본 재료",
     "status": "researched",
-    "verification": null,
+    "verification": "커뮤니티 경험 / 직접 경험 필요",
     "checked_at": "2026-12-15",
-    "area": null,
-    "audience": null,
-    "sources": [],
-    "next_review": null
+    "region": "도쿄 일반 마트 (한국 식재료 코너는 매장별 확인)",
+    "audience": "한국인 이용자",
+    "sources": [
+      {
+        "title": "japan-life.tistory.com",
+        "url": "https://japan-life.tistory.com/26"
+      }
+    ],
+    "next_recheck": "실제 장보기 사진·영수증으로 판매 여부 확인 후, 계절 채소는 계절마다."
   },
   {
     "id": 23,
     "category": "마트·살림",
     "title": "욕실 곰팡이·물때 관리",
     "status": "researched",
-    "verification": null,
+    "verification": "공식 확인(도쿄도·국민생활센터) / 확인 중(물때 제거 세부 방법)",
     "checked_at": "2026-12-15",
-    "area": null,
-    "audience": null,
-    "sources": [],
-    "next_review": null
+    "region": "도쿄 (특히 창문 없는 유닛배스)",
+    "audience": "도쿄 거주자",
+    "sources": [
+      {
+        "title": "www.hokeniryo1.metro.tokyo.lg.jp",
+        "url": "https://www.hokeniryo1.metro.tokyo.lg.jp/allergy/measure/indoor.html"
+      },
+      {
+        "title": "www.kokusen.go.jp",
+        "url": "https://www.kokusen.go.jp/news/data/n-20260318_1.html"
+      }
+    ],
+    "next_recheck": "장마철 전, 세제 라벨·주의 공지 변경 시."
   },
   {
     "id": 24,
     "category": "마트·살림",
     "title": "쓰레기 분리 구별 차이",
     "status": "researched",
-    "verification": null,
+    "verification": "공식 확인(신주쿠구·세타가야구 예시) / 확인 중(23구 전체 비교표)",
     "checked_at": "2026-12-15",
-    "area": null,
-    "audience": null,
-    "sources": [],
-    "next_review": null
+    "region": "도쿄 23구 (다마 지역은 별도 규칙)",
+    "audience": "도쿄 23구 거주자",
+    "sources": [
+      {
+        "title": "www.city.setagaya.lg.jp",
+        "url": "https://www.city.setagaya.lg.jp/02241/407.html"
+      },
+      {
+        "title": "www.city.shinjuku.lg.jp",
+        "url": "https://www.city.shinjuku.lg.jp/content/000259262.pdf"
+      }
+    ],
+    "next_recheck": "이사할 때, 매년 수거 캘린더 갱신·정책 변경 시."
   },
   {
     "id": 25,
     "category": "마트·살림",
     "title": "계절 과일·채소 싸지는 시기",
     "status": "researched",
-    "verification": null,
+    "verification": "공식 확인(계절 대표 식재료) / 커뮤니티 경험·확인 중(월별 가격 하락)",
     "checked_at": "2026-12-15",
-    "area": null,
-    "audience": null,
-    "sources": [],
-    "next_review": null
+    "region": "도쿄 (산지·매장·수입 여부별 변동)",
+    "audience": "도쿄 거주자",
+    "sources": [
+      {
+        "title": "www.maff.go.jp",
+        "url": "https://www.maff.go.jp/j/yusyutu_kokusai/washoku-world-challenge/learning_06.html"
+      },
+      {
+        "title": "kuronekoshop.jp",
+        "url": "https://kuronekoshop.jp/seasonal-foods/"
+      }
+    ],
+    "next_recheck": "계절마다, 실제 매장 가격표 비교 후 월별 갱신."
   },
   {
     "id": 26,
     "category": "직장·생활",
     "title": "급여명세 확인 항목",
     "status": "researched",
-    "verification": null,
+    "verification": "공식 확인 / 실제 항목은 회사별 명세 확인 필요",
     "checked_at": "2026-12-15",
-    "area": null,
-    "audience": null,
-    "sources": [],
-    "next_review": null
+    "region": "일본 (주민세 과세 자치단체는 1월 1일 거주지)",
+    "audience": "급여를 받는 근로자",
+    "sources": [
+      {
+        "title": "www.mhlw.go.jp",
+        "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudouseisaku/chushoukigyou/joken_kankyou_rule.html?utm_source=chatgpt.com"
+      },
+      {
+        "title": "www.nta.go.jp",
+        "url": "https://www.nta.go.jp/publication/pamph/koho/kurashi/html/02_1.htm"
+      },
+      {
+        "title": "www.tax.metro.tokyo.lg.jp",
+        "url": "https://www.tax.metro.tokyo.lg.jp/kazei/life/kojin_ju/tokubetsu/about"
+      }
+    ],
+    "next_recheck": "입사·이직 첫 급여, 매년 6월 주민세 변경, 연말정산 때."
   },
   {
     "id": 27,
     "category": "직장·생활",
     "title": "유급휴가 언제부터",
     "status": "researched",
-    "verification": null,
+    "verification": "공식 확인",
     "checked_at": "2026-12-15",
-    "area": null,
-    "audience": null,
-    "sources": [],
-    "next_review": null
+    "region": "일본 전국",
+    "audience": "근로자",
+    "sources": [
+      {
+        "title": "www.check-roudou.mhlw.go.jp",
+        "url": "https://www.check-roudou.mhlw.go.jp/study/roudousya_yukyu.html"
+      },
+      {
+        "title": "www.mhlw.go.jp",
+        "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudouseisaku/chushoukigyou/joken_kankyou_rule.html?utm_source=chatgpt.com"
+      }
+    ],
+    "next_recheck": "입사 전 취업규칙, 입사 6개월 전, 법령 개정 시."
   },
   {
     "id": 28,
     "category": "직장·생활",
     "title": "회사 경조사비 보통 얼마",
     "status": "researched",
-    "verification": null,
+    "verification": "커뮤니티 경험 / 확인 중, 공식 출처 확인 안 됨",
     "checked_at": "2026-12-15",
-    "area": null,
-    "audience": null,
-    "sources": [],
-    "next_review": null
+    "region": "일본 직장 관습 전반 (도쿄만의 금액 근거 없음)",
+    "audience": "직장인",
+    "sources": [
+      {
+        "title": "biz.moneyforward.com",
+        "url": "https://biz.moneyforward.com/payroll/basic/57265/"
+      },
+      {
+        "title": "www.shop.post.japanpost.jp",
+        "url": "https://www.shop.post.japanpost.jp/shop/pages/gift_contents_100.aspx"
+      }
+    ],
+    "next_recheck": "실제 경조사 발생 시 회사 규정·부서 관례 확인."
   },
   {
     "id": 29,
     "category": "직장·생활",
     "title": "일본어 메일 자주 쓰는 표현",
     "status": "researched",
-    "verification": null,
+    "verification": "커뮤니티 경험 / 확인 중, 공식 정형표현 목록 확인 안 됨",
     "checked_at": "2026-12-15",
-    "area": null,
-    "audience": null,
-    "sources": [],
-    "next_review": null
+    "region": "일본 직장 메일 전반 (사내·사외와 관계별 상이)",
+    "audience": "직장인",
+    "sources": [
+      {
+        "title": "miraivoca.com",
+        "url": "https://miraivoca.com/guide/ja/business-japanese-email"
+      },
+      {
+        "title": "www.jpf.go.jp",
+        "url": "https://www.jpf.go.jp/j/project/japanese/teach/tsushin/bookshelf/201410.html"
+      }
+    ],
+    "next_recheck": "입사 후 실제 사내·사외 메일 톤·서명 확인 뒤."
   },
   {
     "id": 30,
     "category": "직장·생활",
     "title": "도쿄 주말 돈 안 쓰고 보내는 법",
     "status": "researched",
-    "verification": null,
+    "verification": "공식 확인 / 실제 코스 만족도는 직접 경험 필요",
     "checked_at": "2026-12-15",
-    "area": null,
-    "audience": null,
-    "sources": [],
-    "next_review": null
+    "region": "도쿄도",
+    "audience": "시설 이용자",
+    "sources": [
+      {
+        "title": "www.tokyo-park.or.jp",
+        "url": "https://www.tokyo-park.or.jp/park/yoyogi/index.html"
+      },
+      {
+        "title": "www.tokyo-park.or.jp",
+        "url": "https://www.tokyo-park.or.jp/park/ueno/index.html"
+      },
+      {
+        "title": "www.nmwa.go.jp",
+        "url": "https://www.nmwa.go.jp/jp/experience-learn/detail/event_146.html"
+      },
+      {
+        "title": "www.library.metro.tokyo.lg.jp",
+        "url": "https://www.library.metro.tokyo.lg.jp/guide/central_library/"
+      },
+      {
+        "title": "www.kensetsu.metro.tokyo.lg.jp",
+        "url": "https://www.kensetsu.metro.tokyo.lg.jp/park/kouenannai/muryounyuuen"
+      }
+    ],
+    "next_recheck": "방문 직전 각 시설 공식 페이지, 무료 일정은 연도별."
   }
 ]
