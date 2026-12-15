@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>도쿄생활 — 검증된 도쿄 생활 정보</title>
-<meta name="description" content="도쿄 사는 한국인이 헤매지 않도록, 검증된 도쿄 생활 정보와 생활 도구를 모아두는 곳.">
+<meta name="description" content="도쿄 사는 한국인이 헤매지 않도록, 검증된 도쿄 생활 정보를 모아두는 곳.">
 <style>
   *{box-sizing:border-box}
   body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans KR",sans-serif;background:#f7f7f4;color:#1c1c1a}
@@ -25,20 +25,17 @@
   .badge.check{background:#f6ecd9;color:#7a5a1e}
   .src{font-size:13px;margin-top:8px}
   .src a{color:#3a5f8a}
+  .sum{margin:0 0 8px;line-height:1.55}
+  details{margin-top:10px}
+  details summary{cursor:pointer;font-size:14px;font-weight:600}
+  details ul{margin:8px 0;padding-left:20px;line-height:1.65;font-size:14px}
   footer{max-width:880px;margin:0 auto;padding:0 20px 40px;color:#8a8a84;font-size:13px;line-height:1.6}
 </style>
 </head>
 <body>
 <header>
   <h1>도쿄생활</h1>
-  <p class="sub">도쿄 사는 한국인이 헤매지 않도록, 검증된 도쿄 생활 정보와 생활 도구를 모아두는 곳이에요. 글마다 검증 등급과 출처, 확인 날짜를 붙여요.</p>
-  <nav class="tools">
-    <a href="https://duntaegi.github.io/tokyo-toilet/">🚻 도쿄 화장실</a>
-    <a href="https://duntaegi.github.io/shinjuku-voucher/">🎫 신주쿠 상품권</a>
-    <a href="https://duntaegi.github.io/price-compare/">🛒 오늘 최저가</a>
-    <a href="https://duntaegi.github.io/recipes/">🍳 우리집 레시피</a>
-    <a href="https://duntaegi.github.io/JLPT-N1-voca/">📖 일본어 단어장</a>
-  </nav>
+  <p class="sub">도쿄 사는 한국인이 헤매지 않도록, 검증된 도쿄 생활 정보를 모아두는 곳이에요. 글마다 검증 등급과 출처, 확인 날짜를 붙여요.</p>
 </header>
 <main>
   <input type="search" id="q" placeholder="궁금한 걸 검색해 보세요 (예: 국보, 전입신고, 쓰레기)">
@@ -59,7 +56,12 @@ function render(){
     return `<article class="card">
       <span class="badge${check?' check':''}">${esc(a.verification)}</span>
       <h2>${esc(a.title)}</h2>
-      <div class="meta">${esc(a.category)} · ${esc(a.region)}<br>대상: ${esc(a.audience)} · 확인: ${esc(a.checked_at)}</div>
+      ${a.summary?`<p class="sum">${esc(a.summary)}</p>`:''}
+      <div class="meta">${esc(a.category)} · ${esc(a.region)}<br>대상: ${esc(a.audience)} · 확인: ${esc(a.checked_at)} · 출처 ${(a.sources||[]).length}개</div>
+      ${(a.checklist||[]).length||(a.cautions||[]).length?`<details><summary>핵심 체크리스트와 주의사항</summary>
+        ${(a.checklist||[]).length?`<ul>${a.checklist.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`:''}
+        ${(a.cautions||[]).length?`<div class="meta"><strong>주의</strong></div><ul>${a.cautions.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`:''}
+      </details>`:''}
       ${src?`<div class="src">출처: ${src}</div>`:''}
     </article>`;
   }).join(''):'<p class="meta">해당하는 글이 아직 없어요.</p>';
