@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>도쿄생활 — 검증된 도쿄 생활 정보</title>
+<meta name="description" content="도쿄 사는 한국인이 헤매지 않도록, 검증된 도쿄 생활 정보와 생활 도구를 모아두는 곳.">
+<style>
+  *{box-sizing:border-box}
+  body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans KR",sans-serif;background:#f7f7f4;color:#1c1c1a}
+  header{max-width:880px;margin:0 auto;padding:40px 20px 8px}
+  h1{font-size:32px;margin:0 0 8px}
+  .sub{color:#5c5c58;margin:0 0 20px;line-height:1.5}
+  .tools{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 24px}
+  .tools a{background:#fff;border:1px solid #e2e2da;border-radius:999px;padding:8px 14px;color:#1c1c1a;text-decoration:none;font-size:14px}
+  main{max-width:880px;margin:0 auto;padding:0 20px 60px}
+  input[type=search]{width:100%;padding:14px 16px;font-size:16px;border:1px solid #d8d8d0;border-radius:12px;background:#fff}
+  .cats{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 20px}
+  .cats button{border:1px solid #d8d8d0;background:#fff;border-radius:999px;padding:7px 14px;font-size:14px;cursor:pointer}
+  .cats button.on{background:#1c1c1a;color:#fff;border-color:#1c1c1a}
+  .card{background:#fff;border:1px solid #e6e6de;border-radius:14px;padding:18px;margin:0 0 12px}
+  .card h2{font-size:18px;margin:6px 0 8px;line-height:1.4}
+  .meta{font-size:13px;color:#6a6a64;line-height:1.6}
+  .badge{display:inline-block;font-size:12px;font-weight:600;border-radius:6px;padding:3px 8px;background:#eef3e6;color:#4a6428}
+  .badge.check{background:#f6ecd9;color:#7a5a1e}
+  .src{font-size:13px;margin-top:8px}
+  .src a{color:#3a5f8a}
+  footer{max-width:880px;margin:0 auto;padding:0 20px 40px;color:#8a8a84;font-size:13px;line-height:1.6}
+</style>
+</head>
+<body>
+<header>
+  <h1>도쿄생활</h1>
+  <p class="sub">도쿄 사는 한국인이 헤매지 않도록, 검증된 도쿄 생활 정보와 생활 도구를 모아두는 곳이에요. 글마다 검증 등급과 출처, 확인 날짜를 붙여요.</p>
+  <nav class="tools">
+    <a href="https://duntaegi.github.io/tokyo-toilet/">🚻 도쿄 화장실</a>
+    <a href="https://duntaegi.github.io/shinjuku-voucher/">🎫 신주쿠 상품권</a>
+    <a href="https://duntaegi.github.io/price-compare/">🛒 오늘 최저가</a>
+    <a href="https://duntaegi.github.io/recipes/">🍳 우리집 레시피</a>
+    <a href="https://duntaegi.github.io/JLPT-N1-voca/">📖 일본어 단어장</a>
+  </nav>
+</header>
+<main>
+  <input type="search" id="q" placeholder="궁금한 걸 검색해 보세요 (예: 국보, 전입신고, 쓰레기)">
+  <div class="cats" id="cats"></div>
+  <div id="list"></div>
+</main>
+<footer>아직 준비 중인 정보 모음이에요. 공식 확인이 안 된 주제는 “확인 중”으로 표시하고, 확정된 것처럼 쓰지 않아요.</footer>
+<script>
+let articles=[], cat='전체';
+const list=document.getElementById('list'), catsEl=document.getElementById('cats'), q=document.getElementById('q');
+function esc(s){return String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]))}
+function render(){
+  const kw=q.value.trim();
+  const rows=articles.filter(a=>(cat==='전체'||a.category===cat)&&(!kw||(a.title+a.category+a.audience).includes(kw)));
+  list.innerHTML=rows.length?rows.map(a=>{
+    const check=/확인 중|필요|커뮤니티/.test(a.verification||'');
+    const src=(a.sources||[]).map(s=>`<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.title)}</a>`).join(' · ');
+    return `<article class="card">
+      <span class="badge${check?' check':''}">${esc(a.verification)}</span>
+      <h2>${esc(a.title)}</h2>
+      <div class="meta">${esc(a.category)} · ${esc(a.region)}<br>대상: ${esc(a.audience)} · 확인: ${esc(a.checked_at)}</div>
+      ${src?`<div class="src">출처: ${src}</div>`:''}
+    </article>`;
+  }).join(''):'<p class="meta">해당하는 글이 아직 없어요.</p>';
+}
+fetch('data/articles.json').then(r=>r.json()).then(d=>{
+  articles=d;
+  const cats=['전체',...new Set(d.map(a=>a.category))];
+  catsEl.innerHTML=cats.map(c=>`<button data-c="${esc(c)}" class="${c==='전체'?'on':''}">${esc(c)}</button>`).join('');
+  catsEl.addEventListener('click',e=>{
+    const b=e.target.closest('button'); if(!b)return;
+    cat=b.dataset.c;
+    catsEl.querySelectorAll('button').forEach(x=>x.classList.toggle('on',x===b));
+    render();
+  });
+  q.addEventListener('input',render);
+  render();
+}).catch(()=>{list.innerHTML='<p class="meta">데이터를 불러오지 못했어요.</p>'});
+</script>
+</body>
+</html>
